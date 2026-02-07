@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- ✅ VERY IMPORTANT FOR MOBILE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hari Travels | Chittoor AP</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #e60000, #ff9900);
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+      letter-spacing: 2px;
+      color: white;
+    }
+
+    header p {
+      margin: 6px 0;
+      font-size: 18px;
+      color: white;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 26px;
+      color: #e60000;
+      margin: 40px 0 20px;
+    }
+
+    .vehicles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .vehicle-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .vehicle-card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .highlight {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      font-size: 15px;
+    }
+
+    button {
+      background: #25D366;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .contact {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 30px 15px;
+      margin-top: 40px;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    .call-btn, .wa-btn {
+      position: fixed;
+      right: 15px;
+      padding: 14px 18px;
+      border-radius: 50px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .call-btn {
+      bottom: 20px;
+      background: #0a7cff;
+    }
+
+    .wa-btn {
+      bottom: 80px;
+      background: #25D366;
+    }
+
+    /* ✅ MOBILE FIX */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 28px;
+      }
+      .vehicles {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>HARI TRAVELS</h1>
+  <p>Chittoor – Andhra Pradesh</p>
+  <p><strong>Call:</strong> 9441528464, 7989005128</p>
+</header>
+
+<div class="container">
+
+  <h2 class="section-title">Our Vehicles</h2>
+
+  <div class="vehicles">
+    <div class="vehicle-card">
+      <img src="images/car.jpg">
+      <h3>Car</h3>
+      <p>4 + 1 Seater</p>
+    </div>
+
+    <div class="vehicle-card">
+      <img src="images/innova.jpg">
+      <h3>Innova</h3>
+      <p>7 + 1 Seater</p>
+    </div>
+
+    <div class="vehicle-card">
+      <img src="images/traveller.jpg">
+      <h3>Tempo Traveller</h3>
+      <p>9 + 1 / 13 + 1 Seater</p>
+    </div>
+
+    <div class="vehicle-card">
+      <img src="images/bus.jpg">
+      <h3>Bus</h3>
+      <p>25 + 1 Seater</p>
+    </div>
+  </div>
+
+  <h2 class="section-title">Online Booking</h2>
+
+  <div class="highlight">
+    <form onsubmit="
+      window.open(
+      'https://wa.me/919441528464?text=' +
+      encodeURIComponent(
+        'Booking Request%0A' +
+        'Name: ' + name.value + '%0A' +
+        'Phone: ' + phone.value + '%0A' +
+        'Vehicle: ' + vehicle.value + '%0A' +
+        'Date: ' + date.value + '%0A' +
+        'Pickup: ' + pickup.value
+      )
+      );
+      return false;
+    ">
+      <input name="name" placeholder="Your Name" required>
+      <input name="phone" placeholder="Mobile Number" required>
+      <select name="vehicle">
+        <option>Car</option>
+        <option>Innova</option>
+        <option>Tempo Traveller</option>
+        <option>Bus</option>
+      </select>
+      <input type="date" name="date">
+      <input name="pickup" placeholder="Pickup Location">
+      <button type="submit">Book via WhatsApp</button>
+    </form>
+  </div>
+
+</div>
+
+<!-- <div class="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Hari Travels</strong></p>
+  <p>Near RAVI VIDEO MOVIES, Church Street</p>
+  <p>Mittoor, Chittoor – 517001</p>
+  <p><strong>Phone:</strong> 9441528464, 7989005128</p>
+</div> -->
+<div class="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Hari Travels</strong></p>
+  <p>MSR Municipal Complex Opp DEO Office</p>
+  <p>Palamner Road chittoor – 517001</p>
+  <p><strong>Phone:</strong> 9441528464, 7989005128</p>
+</div>
+
+
+<a href="tel:9441528464" class="call-btn">📞 Call</a>
+<a href="https://wa.me/919441528464" class="wa-btn">💬 WhatsApp</a>
+
+<footer>
+  © 2026 Hari Travels. All Rights Reserved.
+</footer>
+
+</body>
+</html>
